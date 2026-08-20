@@ -19,6 +19,8 @@ VOBIZ calls:
 
 import os
 import logging
+from pathlib import Path
+
 import uvicorn
 import requests as req
 
@@ -31,7 +33,9 @@ from pyngrok import ngrok, conf
 
 from appointment_store import AppointmentStore
 
-load_dotenv(dotenv_path="../../.env")
+# Load .env from this file's own directory, so `cp .env.example .env` here works
+# regardless of the directory the server is started from.
+load_dotenv(dotenv_path=Path(__file__).resolve().parent / ".env")
 
 HTTP_PORT = int(os.getenv("HTTP_PORT", "8000"))
 NGROK_AUTH_TOKEN = os.getenv("NGROK_AUTH_TOKEN", "")
