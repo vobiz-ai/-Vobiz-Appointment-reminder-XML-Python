@@ -35,8 +35,8 @@ Each appointment moves through `pending` → `calling` → `confirmed`, `resched
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/vobiz-ai/-Vobiz-Appointment-reminder-XML-Python.git
-cd ./-Vobiz-Appointment-reminder-XML-Python
+git clone https://github.com/vobiz-ai/vobiz-xml-appointment-reminder.git
+cd vobiz-xml-appointment-reminder
 ```
 
 ### 2. Install the dependencies
@@ -137,14 +137,14 @@ Vobiz calls `/answer`, `/appt-choice`, `/appt-cancel-confirm` and `/hangup`. You
 
 - [Docs page for this example](https://www.vobiz.ai/docs/examples/vobiz-appointment-reminder-xml-python)
 - [Reference](./REFERENCE.md): the full call flow, file layout, endpoints and customization notes
-- [Outbound DTMF voice survey with VobizXML](https://github.com/vobiz-ai/Vobiz-Call-Survey-XML-Python): ask several questions on one call.
-- [Voice OTP calls with VobizXML and Python](https://github.com/vobiz-ai/Vobiz-OTP-call-XML-Python): read a one-time code to the person instead.
+- [Outbound DTMF voice survey with VobizXML](https://github.com/vobiz-ai/vobiz-xml-call-survey): ask several questions on one call.
+- [Voice OTP calls with VobizXML and Python](https://github.com/vobiz-ai/vobiz-xml-otp-call): read a one-time code to the person instead.
 - [Make an outbound call](https://www.vobiz.ai/docs/call/make-call): the Call API the server uses.
 - [Gather XML element: collect digits or speech](https://www.vobiz.ai/docs/xml/gather): every `<Gather>` attribute.
 
 ## Support
 
-- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/-Vobiz-Appointment-reminder-XML-Python/issues).
+- **A problem with this example:** [open an issue](https://github.com/vobiz-ai/vobiz-xml-appointment-reminder/issues).
 - **Your account, your numbers or a live call:** in the [Vobiz Console](https://console.vobiz.ai), click **Support** > **Submit a Ticket**. Include the call UUID and the time of the call. Never share your Auth Token.
 - **Platform status:** [status.vobiz.ai](https://status.vobiz.ai)
 
